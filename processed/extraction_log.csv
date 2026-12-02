@@ -1,0 +1,278 @@
+doc_id,page,status,method,chars,note
+KUR-IF-2025,1,excluded,-,0,sampul
+KUR-IF-2025,2,used,text-layer,349,
+KUR-IF-2025,3,used,text-layer,2903,
+KUR-IF-2025,4,excluded,-,0,"daftar isi (judul + nomor halaman, mengganggu retrieval)"
+KUR-IF-2025,5,used,text-layer,706,
+KUR-IF-2025,6,used,text-layer,1192,
+KUR-IF-2025,7,used,text-layer,2235,
+KUR-IF-2025,8,used,text-layer,2864,
+KUR-IF-2025,9,used,text-layer,3110,
+KUR-IF-2025,10,used,text-layer,3289,
+KUR-IF-2025,11,used,text-layer,2977,
+KUR-IF-2025,12,used,text-layer,3090,
+KUR-IF-2025,13,used,text-layer,3605,
+KUR-IF-2025,14,used,text-layer,2831,
+KUR-IF-2025,15,used,text-layer,2261,
+KUR-IF-2025,16,used,text-layer,2897,
+KUR-IF-2025,17,used,text-layer,2440,
+KUR-IF-2025,18,used,text-layer,1901,
+KUR-IF-2025,19,used,text-layer,2216,
+KUR-IF-2025,20,used,text-layer,2976,
+KUR-IF-2025,21,used,text-layer,3183,
+KUR-IF-2025,22,used,text-layer,3636,
+KUR-IF-2025,23,used,text-layer,2870,
+KUR-IF-2025,24,used,text-layer,3642,
+KUR-IF-2025,25,used,text-layer,3873,
+KUR-IF-2025,26,used,text-layer,3455,
+KUR-IF-2025,27,used,text-layer,849,
+KUR-IF-2025,28,used,text-layer,3915,
+KUR-IF-2025,29,used,text-layer,4201,
+KUR-IF-2025,30,used,text-layer,3636,
+KUR-IF-2025,31,used,text-layer,2607,
+KUR-IF-2025,32,used,text-layer,2849,
+KUR-IF-2025,33,used,text-layer,2982,
+KUR-IF-2025,34,used,text-layer,2143,
+KUR-IF-2025,35,used,text-layer,567,
+KUR-IF-2025,36,empty_after_cleaning,text-layer,0,teks < 40 karakter setelah pembersihan (mis. hanya judul; isi berupa gambar/diagram)
+KUR-IF-2025,37,skipped,skipped,0,halaman gambar/diagram tanpa teks (OCR tidak diaktifkan untuk sumber ini)
+KUR-IF-2025,38,used,text-layer,3125,
+KUR-IF-2025,39,used,text-layer,3248,
+KUR-IF-2025,40,used,text-layer,2128,
+KUR-IF-2025,41,used,text-layer,2872,
+KUR-IF-2025,42,used,text-layer,4222,
+KUR-IF-2025,43,used,text-layer,5120,
+KUR-IF-2025,44,used,text-layer,1370,
+KUR-IF-2025,45,used,text-layer,2696,
+KUR-IF-2025,46,used,text-layer,2455,
+KUR-IF-2025,47,used,text-layer,2666,
+KUR-IF-2025,48,used,text-layer,3002,
+KUR-IF-2025,49,used,text-layer,2861,
+KUR-IF-2025,50,used,text-layer,3048,
+KUR-IF-2025,51,used,text-layer,2826,
+KUR-IF-2025,52,used,text-layer,2806,
+KUR-IF-2025,53,used,text-layer,2815,
+KUR-IF-2025,54,used,text-layer,2928,
+KUR-IF-2025,55,used,text-layer,3038,
+KUR-IF-2025,56,used,text-layer,2935,
+KUR-IF-2025,57,used,text-layer,3011,
+KUR-IF-2025,58,used,text-layer,2832,
+KUR-IF-2025,59,used,text-layer,2879,
+KUR-IF-2025,60,used,text-layer,2957,
+KUR-IF-2025,61,used,text-layer,2945,
+KUR-IF-2025,62,used,text-layer,2878,
+KUR-IF-2025,63,used,text-layer,3047,
+KUR-IF-2025,64,used,text-layer,3080,
+KUR-IF-2025,65,used,text-layer,2697,
+KUR-IF-2025,66,used,text-layer,746,
+PEDOMAN-FTI-2025,1,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,2,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,3,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,4,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,5,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,6,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,7,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,8,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,9,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,10,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,11,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,12,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,13,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,14,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,15,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,16,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,17,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,18,excluded,-,0,sampul/kata pengantar/daftar isi/struktur organisasi/susunan pengurus
+PEDOMAN-FTI-2025,19,excluded,-,0,"lambang, sejarah, visi-misi, hymne (di luar cakupan aturan akademik)"
+PEDOMAN-FTI-2025,20,excluded,-,0,"lambang, sejarah, visi-misi, hymne (di luar cakupan aturan akademik)"
+PEDOMAN-FTI-2025,21,excluded,-,0,"lambang, sejarah, visi-misi, hymne (di luar cakupan aturan akademik)"
+PEDOMAN-FTI-2025,22,excluded,-,0,"lambang, sejarah, visi-misi, hymne (di luar cakupan aturan akademik)"
+PEDOMAN-FTI-2025,23,excluded,-,0,"lambang, sejarah, visi-misi, hymne (di luar cakupan aturan akademik)"
+PEDOMAN-FTI-2025,24,excluded,-,0,"lambang, sejarah, visi-misi, hymne (di luar cakupan aturan akademik)"
+PEDOMAN-FTI-2025,25,used,text-layer,2504,
+PEDOMAN-FTI-2025,26,skipped,empty,0,halaman kosong
+PEDOMAN-FTI-2025,27,used,text-layer,2560,
+PEDOMAN-FTI-2025,28,used,text-layer,2821,
+PEDOMAN-FTI-2025,29,used,text-layer,2723,
+PEDOMAN-FTI-2025,30,used,text-layer,1986,
+PEDOMAN-FTI-2025,31,used,text-layer,2040,
+PEDOMAN-FTI-2025,32,used,text-layer,1840,
+PEDOMAN-FTI-2025,33,used,text-layer,2670,
+PEDOMAN-FTI-2025,34,used,text-layer,2599,
+PEDOMAN-FTI-2025,35,used,text-layer,3007,
+PEDOMAN-FTI-2025,36,used,text-layer,2667,
+PEDOMAN-FTI-2025,37,used,text-layer,2207,
+PEDOMAN-FTI-2025,38,used,text-layer,2400,
+PEDOMAN-FTI-2025,39,used,text-layer,2560,
+PEDOMAN-FTI-2025,40,used,text-layer,2159,
+PEDOMAN-FTI-2025,41,used,text-layer,2611,
+PEDOMAN-FTI-2025,42,used,text-layer,2634,
+PEDOMAN-FTI-2025,43,used,text-layer,2184,
+PEDOMAN-FTI-2025,44,used,text-layer,2312,
+PEDOMAN-FTI-2025,45,used,text-layer,2439,
+PEDOMAN-FTI-2025,46,used,text-layer,2946,
+PEDOMAN-FTI-2025,47,used,text-layer,2560,
+PEDOMAN-FTI-2025,48,used,text-layer,2263,
+PEDOMAN-FTI-2025,49,used,text-layer,2275,
+PEDOMAN-FTI-2025,50,used,text-layer,2417,
+PEDOMAN-FTI-2025,51,used,text-layer,2342,
+PEDOMAN-FTI-2025,52,used,text-layer,2111,
+PEDOMAN-FTI-2025,53,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,54,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,55,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,56,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,57,skipped,skipped,0,Tesseract tidak tersedia - halaman scan dilewati
+PEDOMAN-FTI-2025,58,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,59,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,60,used,text-layer,2538,
+PEDOMAN-FTI-2025,61,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,62,used,text-layer,2247,
+PEDOMAN-FTI-2025,63,used,text-layer,163,
+PEDOMAN-FTI-2025,64,used,text-layer,1836,
+PEDOMAN-FTI-2025,65,used,text-layer,1750,
+PEDOMAN-FTI-2025,66,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,67,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,68,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,69,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,70,skipped,skipped,0,"scan resolusi rendah (~70 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,71,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,72,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,73,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,74,used,text-layer,2430,
+PEDOMAN-FTI-2025,75,used,text-layer,2525,
+PEDOMAN-FTI-2025,76,used,text-layer,2107,
+PEDOMAN-FTI-2025,77,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,78,used,text-layer,4416,
+PEDOMAN-FTI-2025,79,skipped,skipped,0,hanya berisi teks/tabel diputar 90° yang tidak terdeteksi sebagai tabel - dilewati
+PEDOMAN-FTI-2025,80,used,text-layer,2200,
+PEDOMAN-FTI-2025,81,used,text-layer,2615,
+PEDOMAN-FTI-2025,82,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,83,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,84,skipped,skipped,0,"scan resolusi rendah (~103 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,85,skipped,skipped,0,"scan resolusi rendah (~96 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,86,skipped,skipped,0,"scan resolusi rendah (~96 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,87,skipped,skipped,0,"scan resolusi rendah (~96 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,88,skipped,skipped,0,"scan resolusi rendah (~96 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,89,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,90,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,91,skipped,skipped,0,"scan resolusi rendah (~72 dpi) - OCR tidak andal, halaman dilewati"
+PEDOMAN-FTI-2025,92,skipped,empty,0,halaman kosong
+PEDOMAN-FTI-2025,93,used,text-layer,2059,
+PEDOMAN-FTI-2025,94,used,text-layer,2386,
+PEDOMAN-FTI-2025,95,used,text-layer,331,
+PEDOMAN-FTI-2025,96,used,text-layer,53,
+PEDOMAN-FTI-2025,97,used,text-layer,924,
+PEDOMAN-FTI-2025,98,used,text-layer,2994,
+PEDOMAN-FTI-2025,99,used,text-layer,108,
+PEDOMAN-FTI-2025,100,used,text-layer,78,
+PEDOMAN-FTI-2025,101,used,text-layer,124,
+PEDOMAN-FTI-2025,102,used,text-layer,74,
+PEDOMAN-FTI-2025,103,used,text-layer,120,
+PEDOMAN-FTI-2025,104,used,text-layer,2523,
+PEDOMAN-FTI-2025,105,used,text-layer,88,
+PEDOMAN-FTI-2025,106,used,text-layer,921,
+PEDOMAN-FTI-2025,107,used,text-layer,779,
+PEDOMAN-FTI-2025,108,used,text-layer,1479,
+PEDOMAN-FTI-2025,109,used,text-layer,67,
+PEDOMAN-FTI-2025,110,used,text-layer,920,
+PEDOMAN-FTI-2025,111,used,text-layer,2363,
+PEDOMAN-FTI-2025,112,used,text-layer,2979,
+PEDOMAN-FTI-2025,113,used,text-layer,2540,
+PEDOMAN-FTI-2025,114,used,text-layer,2672,
+PEDOMAN-FTI-2025,115,used,text-layer,1565,
+PEDOMAN-FTI-2025,116,used,text-layer,2630,
+PEDOMAN-FTI-2025,117,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,118,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,119,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,120,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,121,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,122,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,123,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,124,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,125,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,126,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,127,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,128,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,129,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,130,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,131,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,132,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,133,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,134,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,135,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,136,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,137,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,138,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,139,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,140,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,141,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,142,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,143,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,144,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,145,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,146,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,147,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,148,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,149,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,150,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,151,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,152,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,153,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,154,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,155,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,156,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,157,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,158,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,159,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,160,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,161,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,162,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,163,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,164,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,165,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,166,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,167,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,168,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,169,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,170,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,171,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,172,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,173,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,174,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,175,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,176,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,177,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,178,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,179,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,180,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,181,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,182,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,183,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,184,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,185,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,186,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,187,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,188,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,189,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,190,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,191,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,192,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,193,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,194,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,195,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,196,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,197,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,198,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,199,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,200,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,201,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,202,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,203,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,204,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,205,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,206,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,207,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,208,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,209,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,210,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)
+PEDOMAN-FTI-2025,211,excluded,-,0,bab Fakultas Teknologi Industri per departemen (berupa scan; bagian kurikulum Informatika sengaja dikecualikan karena sudah diwakili Buku Kurikulum 2025)

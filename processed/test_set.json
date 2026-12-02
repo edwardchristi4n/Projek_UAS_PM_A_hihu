@@ -1,0 +1,1733 @@
+[
+  {
+    "id": "Q01",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa jumlah SKS minimal untuk lulus dari Program Studi Sarjana Informatika UAJY dan berapa lama waktu studinya?",
+    "reference_answer": "Minimal 144 SKS yang dirancang untuk diselesaikan dalam 8 semester.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          5,
+          15
+        ],
+        "page_labels": [
+          "5",
+          "15"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p005_01",
+      "KUR-IF-2025_p015_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 5,
+        "text": "Jumlah SKS: minimal 144 SKS.",
+        "unit_id": "KUR-IF-2025_p005_01",
+        "page_label": "5",
+        "section": "PROFIL KURIKULUM"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 5,
+        "text": "Waktu Pelaksanaan: 8 Semester.",
+        "unit_id": "KUR-IF-2025_p005_01",
+        "page_label": "5",
+        "section": "PROFIL KURIKULUM"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 15,
+        "text": "dirancang untuk dapat diselesaikan dalam jangka waktu 8 semester dan menyelesaikan minimal 144 SKS",
+        "unit_id": "KUR-IF-2025_p015_02",
+        "page_label": "15",
+        "section": "H. WAKTU dan SKS"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Bagaimana rincian minimal SKS mata kuliah wajib, pilihan peminatan, pilihan bebas, dan tugas akhir?",
+    "reference_answer": "Mata kuliah wajib 108 SKS, pilihan peminatan 15 SKS, pilihan bebas 15 SKS, dan Tugas Akhir 6 SKS (total minimal 144 SKS).",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          15
+        ],
+        "page_labels": [
+          "15"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p015_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 15,
+        "text": "Mahasiswa minimal harus mengambil matakuliah wajib 108 SKS, matakuliah pilihan peminatan 15 SKS, matakuliah pilihan bebas 15 SKS, dan Tugas Akhir sebesar 6 SKS.",
+        "unit_id": "KUR-IF-2025_p015_02",
+        "page_label": "15",
+        "section": "H. WAKTU dan SKS"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa gelar yang diperoleh lulusan Sarjana Informatika UAJY?",
+    "reference_answer": "Sarjana Komputer (S.Kom).",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          5,
+          8
+        ],
+        "page_labels": [
+          "5",
+          "8"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p005_01",
+      "KUR-IF-2025_p008_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 8,
+        "text": "Sarjana Komputer (S. Kom)",
+        "unit_id": "KUR-IF-2025_p008_02",
+        "page_label": "8",
+        "section": "E. GELAR SETELAH LULUS DARI PROGRAM STUDI SARJANA INFORMATIKA"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 5,
+        "text": "Gelar lulusan: S.Kom.",
+        "unit_id": "KUR-IF-2025_p005_01",
+        "page_label": "5",
+        "section": "PROFIL KURIKULUM"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "daftar",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa saja bidang peminatan di Kurikulum Sarjana Informatika 2025?",
+    "reference_answer": "Empat peminatan: Software Development (Pengembangan Perangkat Lunak), Data Engineering (Rekayasa Data), Artificial Intelligence Engineering (Rekayasa Kecerdasan Artifisial), dan Security Engineering (Rekayasa Keamanan).",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          3
+        ],
+        "page_labels": [
+          "3"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p003_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 3,
+        "text": "Software Development (Pengembangan Perangkat Lunak), Data Engineering (Rekayasa Data), Artificial Intelligence Engineering (Rekayasa Kecerdasan Artifisial), dan Security Engineering (Rekayasa Keamanan)",
+        "unit_id": "KUR-IF-2025_p003_01",
+        "page_label": "3",
+        "section": "KATA PENGANTAR"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa jumlah mata kuliah yang harus diselesaikan sebagai syarat kelulusan?",
+    "reference_answer": "49 mata kuliah: 39 mata kuliah wajib, 5 mata kuliah pilihan peminatan, dan 5 mata kuliah pilihan bebas.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          5
+        ],
+        "page_labels": [
+          "5"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p005_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 5,
+        "text": "Jumlah mata kuliah syarat kelulusan: 49 (39 mata kuliah wajib, 5 mata kuliah pilihan peminatan, dan 5 mata kuliah pilihan bebas).",
+        "unit_id": "KUR-IF-2025_p005_01",
+        "page_label": "5",
+        "section": "PROFIL KURIKULUM"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa syarat untuk mengambil mata kuliah Struktur Data?",
+    "reference_answer": "Mahasiswa harus sudah lulus IF2510204 Dasar Pemrograman dengan nilai minimal C.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          30
+        ],
+        "page_labels": [
+          "30"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p030_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 30,
+        "text": "Mahasiswa dapat mengambil mata kuliah IF2514304 Struktur Data setelah lulus IF2510204 Dasar Pemrograman dengan nilai minimal C.",
+        "unit_id": "KUR-IF-2025_p030_02",
+        "page_label": "30",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa prasyarat mata kuliah Pembelajaran Mendalam?",
+    "reference_answer": "Minimal sudah lulus 80 SKS dan lulus Pengantar Kecerdasan Buatan dengan nilai minimal D. Pembelajaran Mendalam (IF2551503) termasuk mata kuliah peminatan AI Engineer yang wajib sebagai prasyarat P2SP AIE.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          32
+        ],
+        "page_labels": [
+          "32"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p032_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 32,
+        "text": "Kode MK: IF2551503; Mata Kuliah (MK): Pembelajaran Mendalam; Prasyarat: Min. lulus 80 SKS, lulus Pengantar Kecerdasan Buatan min. D; Keterangan: Wajib sebagai prasyarat P2SP AIE.",
+        "unit_id": "KUR-IF-2025_p032_01",
+        "page_label": "32",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Kapan mahasiswa boleh mulai mengambil mata kuliah pilihan?",
+    "reference_answer": "Setelah lulus minimal 80 SKS mata kuliah wajib. Beberapa mata kuliah pilihan juga mensyaratkan kelulusan mata kuliah prasyarat tertentu.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          31
+        ],
+        "page_labels": [
+          "31"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p031_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 31,
+        "text": "Mahasiswa dapat mengambil mata kuliah pilihan setelah lulus minimal 80 SKS mata kuliah wajib.",
+        "unit_id": "KUR-IF-2025_p031_02",
+        "page_label": "31",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa saja syarat untuk melaksanakan Kerja Praktik?",
+    "reference_answer": "Telah mengikuti sosialisasi Kerja Praktik dari Program Studi, telah lulus minimal 110 SKS, dan lulus mata kuliah Proyek Pengembangan Solusi Profesional minimal C.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          34
+        ],
+        "page_labels": [
+          "34"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p034_01",
+      "KUR-IF-2025_p034_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "a. Telah mengikuti sosialisasi Kerja Praktik",
+        "unit_id": "KUR-IF-2025_p034_01",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "b. Telah lulus minimal 110 SKS.",
+        "unit_id": "KUR-IF-2025_p034_01",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "c. Lulus mata kuliah Proyek Pengembangan Solusi Profesional minimal C.",
+        "unit_id": "KUR-IF-2025_p034_01",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa syarat mengikuti kegiatan magang dan mata kuliah apa yang wajib diambil bersamaan?",
+    "reference_answer": "Telah mengikuti sosialisasi magang, lulus minimal 110 SKS, dan lulus Proyek Pengembangan Solusi Profesional minimal B. Bersamaan dengan magang wajib mengambil Penulisan Proposal Tugas Akhir, Kepemimpinan dan Manajemen Tim dalam Profesi TI, Pemecahan Masalah dan Berpikir Kritis dalam Pengembangan Solusi TI, Pengembangan Diri dan Adaptasi Profesional, serta Kapita Selekta.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          34
+        ],
+        "page_labels": [
+          "34"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p034_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "c. Lulus mata kuliah Proyek Pengembangan Solusi Profesional minimal B.",
+        "unit_id": "KUR-IF-2025_p034_02",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "Kepemimpinan dan Manajemen Tim dalam Profesi TI",
+        "unit_id": "KUR-IF-2025_p034_02",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "Kapita Selekta bersamaan dengan pelaksanaan Magang.",
+        "unit_id": "KUR-IF-2025_p034_02",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa saja persyaratan untuk mengambil mata kuliah Tugas Akhir?",
+    "reference_answer": "IPK minimal 2,27; pernah menempuh minimal 138 SKS; lulus minimal 135 SKS; jumlah nilai D maksimal 25% dari seluruh mata kuliah yang telah diambil; dan lulus Penulisan Proposal Tugas Akhir. Tugas Akhir boleh diambil bersamaan dengan maksimal 1 mata kuliah mengulang.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          34,
+          35
+        ],
+        "page_labels": [
+          "34",
+          "35"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p034_04",
+      "KUR-IF-2025_p035_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "a. IPK minimal 2,27.",
+        "unit_id": "KUR-IF-2025_p034_04",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "b. Pernah menempuh minimal 138 SKS .",
+        "unit_id": "KUR-IF-2025_p034_04",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "c. Lulus minimal 135 SKS.",
+        "unit_id": "KUR-IF-2025_p034_04",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 35,
+        "text": "d. Jumlah nilai D maksimal 25% dari seluruh mata kuliah yang telah diambil.",
+        "unit_id": "KUR-IF-2025_p035_01",
+        "page_label": "35",
+        "section": "M. PERSYARATAN KHUSUS"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 35,
+        "text": "Pengambilan Tugas Akhir boleh bersamaan dengan maksimal 1 mata kuliah mengulang.",
+        "unit_id": "KUR-IF-2025_p035_01",
+        "page_label": "35",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa syarat mengambil mata kuliah Proyek Pengembangan Solusi Profesional?",
+    "reference_answer": "Lulus Basis Data (IF2515304), Rekayasa Perangkat Lunak (IF2520403), dan tiga mata kuliah wajib peminatan dengan nilai minimal C.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          31
+        ],
+        "page_labels": [
+          "31"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p031_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 31,
+        "text": "Mahasiswa dapat mengambil mata kuliah IF2528604 Proyek Pengembangan Solusi Profesional setelah lulus IF2515304 Basis Data dan IF2520403 Rekayasa Perangkat Lunak dan tiga matakuliah wajib peminatan dengan nilai minimal C.",
+        "unit_id": "KUR-IF-2025_p031_01",
+        "page_label": "31",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "category": "daftar",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Mata kuliah apa saja yang diambil di semester 1 dan berapa total SKS-nya?",
+    "reference_answer": "8 mata kuliah dengan total 20 SKS: Aljabar Linier, Statistika Dasar, Logika Komputasional, Pemikiran Desain dan Kreativitas, Pengantar Teknologi Informasi, Pengantar Sistem Digital, Masyarakat Digital, dan Pendidikan Pancasila.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          28,
+          38
+        ],
+        "page_labels": [
+          "28",
+          "38"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p028_01",
+      "KUR-IF-2025_p038_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 38,
+        "text": "[Semester 1] Total: 8 mata kuliah, 20 SKS.",
+        "unit_id": "KUR-IF-2025_p038_01",
+        "page_label": "38",
+        "section": "O. PENGAMBILAN MATAKULIAH"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 28,
+        "text": "[MATAKULIAH WAJIB | Semester 1] Kode MK: IF2501103; Mata Kuliah (MK): Aljabar Linier; Semester: 1; Bobot SKS: 3.",
+        "unit_id": "KUR-IF-2025_p028_01",
+        "page_label": "28",
+        "section": "L. MATA KULIAH"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa SKS mata kuliah Dasar Pemrograman dan di semester berapa diambil?",
+    "reference_answer": "Dasar Pemrograman (IF2510204) berbobot 4 SKS dan diambil di semester 2.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          28
+        ],
+        "page_labels": [
+          "28"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p028_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 28,
+        "text": "Kode MK: IF2510204; Mata Kuliah (MK): Dasar Pemrograman; Semester: 2; Bobot SKS: 4.",
+        "unit_id": "KUR-IF-2025_p028_01",
+        "page_label": "28",
+        "section": "L. MATA KULIAH"
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "category": "daftar",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa saja mata kuliah pilihan peminatan AI Engineer?",
+    "reference_answer": "Teknik Penambangan Data, Pembelajaran Mesin, Pembelajaran Mendalam, Metode Numerik, Statistika Inferensial (semester 5), serta Matematika Pembelajaran Mesin, Pemrosesan Bahasa Alami, Kecerdasan Hibrida, Pengenalan Pola, dan Pengolahan Citra Digital (semester 6); masing-masing 3 SKS.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          29,
+          30
+        ],
+        "page_labels": [
+          "29",
+          "30"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p029_01",
+      "KUR-IF-2025_p030_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 29,
+        "text": "[MATAKULIAH PILIHAN PEMINATAN | AI Engineer (AIE)] Kode MK: IF2549503; Mata Kuliah (MK): Teknik Penambangan Data; Semester: 5; Bobot SKS: 3.",
+        "unit_id": "KUR-IF-2025_p029_01",
+        "page_label": "29",
+        "section": "L. MATA KULIAH"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 30,
+        "text": "[MATAKULIAH PILIHAN PEMINATAN | AI Engineer (AIE)] Kode MK: IF2558603; Mata Kuliah (MK): Pengolahan Citra Digital; Semester: 6; Bobot SKS: 3.",
+        "unit_id": "KUR-IF-2025_p030_01",
+        "page_label": "30",
+        "section": "L. MATA KULIAH"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa saja materi yang dipelajari di mata kuliah Pembelajaran Mendalam?",
+    "reference_answer": "Metode deep learning dan penerapannya (misalnya NLP dan computer vision): pengenalan deep learning, deep sequence modelling, deep computer vision, deep generative modelling, deep reinforcement learning, hingga large language modelling, disertai praktik membangun dan mengimplementasikan neural network.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          60
+        ],
+        "page_labels": [
+          "60"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p060_03"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 60,
+        "text": "deep sequence modelling, deep computer vision, deep generative modelling, deep reinforcement learning",
+        "unit_id": "KUR-IF-2025_p060_03",
+        "page_label": "60",
+        "section": "Deskripsi Mata Kuliah Kurikulum"
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa visi Program Studi Sarjana Informatika UAJY?",
+    "reference_answer": "Menjadi komunitas Informatika yang berjiwa unggul, inklusif, humanis, serta kompeten dan kompetitif dalam cahaya kebenaran.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          7
+        ],
+        "page_labels": [
+          "7"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p007_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 7,
+        "text": "Menjadi komunitas Informatika yang berjiwa unggul, inklusif, humanis, serta kompeten dan kompetitif dalam cahaya kebenaran",
+        "unit_id": "KUR-IF-2025_p007_02",
+        "page_label": "7",
+        "section": "B. VISI PROGRAM STUDI SARJANA INFORMATIKA"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Kapan mahasiswa Informatika boleh melaksanakan ujian pendadaran?",
+    "reference_answer": "Setelah menyelesaikan Tugas Akhir dan lulus Pancasila, Kewarganegaraan, Pendidikan Agama, Bahasa Indonesia (MPK), serta Kuliah Kerja Nyata dan Bahasa Inggris Khusus dengan nilai minimal C.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          35
+        ],
+        "page_labels": [
+          "35"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p035_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 35,
+        "text": "Mahasiswa dapat melaksanakan ujian pendadaran jika telah menyelesaikan Tugas Akhir dan lulus mata kuliah Pancasila, Kewarganegaraan, Pendidikan Agama, dan Bahasa Indonesia (mata kuliah MPK), serta Kuliah Kerja Nyata, dan Bahasa Inggris Khusus minimal C.",
+        "unit_id": "KUR-IF-2025_p035_01",
+        "page_label": "35",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Kapan Kurikulum Sarjana Informatika 2025 akan dievaluasi?",
+    "reference_answer": "Evaluasi minor dilakukan pada tahun 2027 (tanpa mengubah struktur kurikulum); evaluasi mayor dilakukan setiap 4 tahun sehingga kurikulum ini dievaluasi pada tahun 2028.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          41
+        ],
+        "page_labels": [
+          "41"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p041_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 41,
+        "text": "evaluasi minor akan dilakukan pada tahun 2027",
+        "unit_id": "KUR-IF-2025_p041_02",
+        "page_label": "41",
+        "section": "T. EVALUASI KURIKULUM"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 41,
+        "text": "Evaluasi mayor dilakukan setiap 4 tahun. Dengan demikian, maka kurikulum ini akan dievaluasi pada tahun 2028.",
+        "unit_id": "KUR-IF-2025_p041_02",
+        "page_label": "41",
+        "section": "T. EVALUASI KURIKULUM"
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Di semester 5, apa saja yang wajib diambil mahasiswa dan berapa SKS?",
+    "reference_answer": "4 mata kuliah wajib dan 3 mata kuliah peminatan wajib dengan total 19 SKS.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          38
+        ],
+        "page_labels": [
+          "38"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p038_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 38,
+        "text": "Pada semester 5, mahasiswa wajib mengambil mata kuliah wajib semester 5 (4 matakuliah wajib dan 3 matakuliah peminatan wajib – 19 SKS).",
+        "unit_id": "KUR-IF-2025_p038_01",
+        "page_label": "38",
+        "section": "O. PENGAMBILAN MATAKULIAH"
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa lama maksimal cuti studi untuk mahasiswa program sarjana (S1)?",
+    "reference_answer": "Maksimal 2 semester, baik berurutan maupun tidak. Masa cuti tidak diperhitungkan sebagai masa studi.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          40
+        ],
+        "page_labels": [
+          "22"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p040_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 40,
+        "text": "b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 2 (dua) semester, baik berurutan maupun tidak.",
+        "unit_id": "PEDOMAN-FTI-2025_p040_01",
+        "page_label": "22",
+        "section": "H. Cuti Studi"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 40,
+        "text": "c. Cuti studi tidak diperhitungkan sebagai masa studi.",
+        "unit_id": "PEDOMAN-FTI-2025_p040_01",
+        "page_label": "22",
+        "section": "H. Cuti Studi"
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa syarat mengajukan cuti studi bagi mahasiswa S1?",
+    "reference_answer": "Telah mengikuti kegiatan akademik sekurang-kurangnya 2 tahun, telah lolos evaluasi studi 2 tahun, tidak sedang mengerjakan Tugas Akhir/Skripsi, dan pada semester sebelumnya berstatus mahasiswa aktif.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          39,
+          40
+        ],
+        "page_labels": [
+          "21",
+          "22"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p039_02",
+      "PEDOMAN-FTI-2025_p040_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 39,
+        "text": "Mahasiswa telah mengikuti kegiatan akademik sekurang-kurangnya 2 (dua) tahun.",
+        "unit_id": "PEDOMAN-FTI-2025_p039_02",
+        "page_label": "21",
+        "section": "H. Cuti Studi"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 40,
+        "text": "Mahasiswa tidak sedang mengerjakan Tugas Akhir atau Skripsi.",
+        "unit_id": "PEDOMAN-FTI-2025_p040_01",
+        "page_label": "22",
+        "section": "H. Cuti Studi"
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa SKS maksimal yang boleh diambil dalam satu semester?",
+    "reference_answer": "Ditentukan oleh IP Semester sebelumnya: IPS kurang dari 3,00 maksimal 21 SKS; IPS lebih dari 3,00 maksimal 24 SKS (Tabel A-3, SK Rektor No. 125/LA/AKD/REV/2023). Pada semester pertama mahasiswa baru mengambil mata kuliah yang ditentukan fakultas.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          43
+        ],
+        "page_labels": [
+          "25"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p043_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 43,
+        "text": "Program: Sarjana; IP: < 3,00; Jumlah SKS yang dapat direncanakan: 21 SKS.",
+        "unit_id": "PEDOMAN-FTI-2025_p043_01",
+        "page_label": "25",
+        "section": "J. Perkuliahan"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 43,
+        "text": "Program: Sarjana; IP: > 3,00; Jumlah SKS yang dapat direncanakan: 24 SKS.",
+        "unit_id": "PEDOMAN-FTI-2025_p043_01",
+        "page_label": "25",
+        "section": "J. Perkuliahan"
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa rentang nilai angka untuk nilai huruf B+ dan berapa nilai indeksnya?",
+    "reference_answer": "Nilai B+ untuk nilai angka 75 - 79,99 dengan nilai indeks 3,30.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          45
+        ],
+        "page_labels": [
+          "27"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p045_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 45,
+        "text": "Nilai Angka: 75 - 79.99; Nilai Huruf: B+; Nilai Indeks: 3,30.",
+        "unit_id": "PEDOMAN-FTI-2025_p045_01",
+        "page_label": "27",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa persen minimal kehadiran kuliah agar boleh mengikuti Ujian Akhir Semester?",
+    "reference_answer": "Sekurang-kurangnya 75% dari jumlah pertemuan perkuliahan dalam satu semester.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          42
+        ],
+        "page_labels": [
+          "24"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p042_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 42,
+        "text": "Mahasiswa wajib mengikuti kegiatan perkuliahan sekurang-kurangnya 75% dari jumlah pertemuan kegiatan perkuliahan dalam satu semester untuk dapat mengikuti Ujian Akhir Semester.",
+        "unit_id": "PEDOMAN-FTI-2025_p042_01",
+        "page_label": "24",
+        "section": "J. Perkuliahan"
+      }
+    ]
+  },
+  {
+    "id": "Q26",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa syarat agar mahasiswa Informatika tidak terkena pemutusan hak studi pada evaluasi dua tahun pertama?",
+    "reference_answer": "Setelah dua tahun pertama (semester IV) harus mencapai sekurang-kurangnya 40 SKS dengan IPK sekurang-kurangnya sama dengan syarat program studi, yaitu IPK ≥ 2,25 untuk Informatika.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          46
+        ],
+        "page_labels": [
+          "28"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p046_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 46,
+        "text": "dapat mencapai sekurang-kurangnya 40 (empat puluh) SKS",
+        "unit_id": "PEDOMAN-FTI-2025_p046_01",
+        "page_label": "28",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 46,
+        "text": "Prodi: Informatika; IPK: IPK ≥ 2,25.",
+        "unit_id": "PEDOMAN-FTI-2025_p046_01",
+        "page_label": "28",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      }
+    ]
+  },
+  {
+    "id": "Q27",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa yang terjadi jika mahasiswa S1 belum lulus setelah 6 tahun masa studi?",
+    "reference_answer": "Mahasiswa yang tidak dapat menyelesaikan studinya dalam enam tahun masa studi akan diberi Surat Pemutusan Hak Studi oleh Rektor (evaluasi definitif setelah semester XII).",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          46
+        ],
+        "page_labels": [
+          "28"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p046_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 46,
+        "text": "Mahasiswa yang tidak dapat menyelesaikan studinya dalam enam tahun masa studi akan diberi Surat Pemutusan Hak Studi oleh Rektor.",
+        "unit_id": "PEDOMAN-FTI-2025_p046_01",
+        "page_label": "28",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      }
+    ]
+  },
+  {
+    "id": "Q28",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa syarat lulusan S1 mendapat predikat cum laude?",
+    "reference_answer": "IPK 3,51 - 4,00 (predikat Pujian/Excellent) dapat ditetapkan menjadi cum laude apabila masa studi maksimal masa studi normal ditambah 1 semester dan tidak ada mata kuliah dengan nilai kurang dari B.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          48
+        ],
+        "page_labels": [
+          "30"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p048_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 48,
+        "text": "dapat ditetapkan menjadi predikat CUM LAUDE apabila masa studi lulusan maksimal adalah masa studi normal sesuai program studinya ditambah 1 (satu) semester, dan tidak ada mata kuliah dengan nilai kurang dari B.",
+        "unit_id": "PEDOMAN-FTI-2025_p048_01",
+        "page_label": "30",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      }
+    ]
+  },
+  {
+    "id": "Q29",
+    "category": "numerik",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa denda keterlambatan pembayaran SPP untuk mahasiswa program sarjana?",
+    "reference_answer": "Denda 15% dari SPP Tetap atau SPP Variabel untuk Program Sarjana (10% untuk Profesi, Magister, dan Doktor).",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          39
+        ],
+        "page_labels": [
+          "21"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p039_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 39,
+        "text": "Keterlambatan pembayaran akan dikenakan sanksi denda sebesar 15% dari SPP Tetap atau SPP Variabel untuk Program Sarjana",
+        "unit_id": "PEDOMAN-FTI-2025_p039_01",
+        "page_label": "21",
+        "section": "G. Herregistrasi"
+      }
+    ]
+  },
+  {
+    "id": "Q30",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa akibatnya jika mahasiswa tidak aktif selama dua semester berturut-turut?",
+    "reference_answer": "Mahasiswa dinyatakan mengundurkan diri dari Universitas Atma Jaya Yogyakarta. Masa tidak aktif juga diperhitungkan sebagai masa studi.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          41
+        ],
+        "page_labels": [
+          "23"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p041_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 41,
+        "text": "Jika Mahasiswa Tidak Aktif selama 2 (dua) semester berturut-turut, maka dinyatakan mengundurkan diri dari Universitas Atma Jaya Yogyakarta.",
+        "unit_id": "PEDOMAN-FTI-2025_p041_02",
+        "page_label": "23",
+        "section": "I. Mahasiswa Tidak Aktif"
+      }
+    ]
+  },
+  {
+    "id": "Q31",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa bobot SKS Kuliah Kerja Nyata (KKN)?",
+    "reference_answer": "KKN adalah aktivitas akademik wajib UAJY dengan bobot 2 SKS.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          43
+        ],
+        "page_labels": [
+          "25"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p043_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 43,
+        "text": "KKN adalah aktivitas akademik wajib UAJY yang dilaksanakan dengan bobot 2 SKS.",
+        "unit_id": "PEDOMAN-FTI-2025_p043_02",
+        "page_label": "25",
+        "section": "K. Kuliah Kerja Nyata (KKN)"
+      }
+    ]
+  },
+  {
+    "id": "Q32",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Nilai berapa yang bisa diperbaiki lewat program remedi dan berapa nilai maksimal setelah remedi?",
+    "reference_answer": "Mata kuliah dengan nilai maksimum B- yang dapat mengikuti remedi (dengan kehadiran minimal 75% dan mengikuti semua evaluasi). Nilai tertinggi hasil remedi maksimum B.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          50
+        ],
+        "page_labels": [
+          "32"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p050_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 50,
+        "text": "Nilai mata kuliah yang dapat mengikuti program remedi maksimum B-.",
+        "unit_id": "PEDOMAN-FTI-2025_p050_01",
+        "page_label": "32",
+        "section": "O. Program Remedi"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 50,
+        "text": "Nilai tertinggi pada program remedi maksimum B",
+        "unit_id": "PEDOMAN-FTI-2025_p050_01",
+        "page_label": "32",
+        "section": "O. Program Remedi"
+      }
+    ]
+  },
+  {
+    "id": "Q33",
+    "category": "faktual",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa kali wisuda diselenggarakan dalam setahun?",
+    "reference_answer": "4 kali setahun, pada hari Sabtu minggu terakhir bulan November, Februari, Mei, dan Agustus.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          49
+        ],
+        "page_labels": [
+          "31"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p049_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 49,
+        "text": "Wisuda Sarjana, Magister dan Doktor diselenggarakan 4 (empat) kali dalam satu tahun, pada hari sabtu minggu terakhir bulan November, Februari, Mei, dan Agustus.",
+        "unit_id": "PEDOMAN-FTI-2025_p049_01",
+        "page_label": "31",
+        "section": "N. Wisuda Program Sarjana, Pendidikan Profesi, Magister, dan Doktor"
+      }
+    ]
+  },
+  {
+    "id": "Q34",
+    "category": "prosedur",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Dalam kondisi apa ujian susulan boleh dilaksanakan dan kapan batas pengajuannya?",
+    "reference_answer": "Hanya jika peserta menjalani rawat inap di rumah sakit, sedang berkabung karena keluarga dekat meninggal, atau mewakili universitas/daerah/negara (dengan bukti). Permohonan diajukan paling lambat 1 minggu setelah ujian dilaksanakan.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          45
+        ],
+        "page_labels": [
+          "27"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p045_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 45,
+        "text": "peserta ujian menjalani rawat inap di rumah sakit",
+        "unit_id": "PEDOMAN-FTI-2025_p045_01",
+        "page_label": "27",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 45,
+        "text": "Permohonan ujian susulan harus diajukan paling lambat 1 minggu setelah ujian dilaksanakan.",
+        "unit_id": "PEDOMAN-FTI-2025_p045_01",
+        "page_label": "27",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      }
+    ]
+  },
+  {
+    "id": "Q35",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa saja persyaratan kelulusan dalam yudisium?",
+    "reference_answer": "Menyerahkan sertifikat Bahasa Inggris, lulus MPK dengan nilai minimal C, memenuhi IPK minimal kelulusan, wajib simpan dan publikasi karya ilmiah, serta memenuhi minimal 65 Satuan Aktivitas (SA).",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          48
+        ],
+        "page_labels": [
+          "30"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p048_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 48,
+        "text": "Syarat Yudisium mahasiswa menyerahkan sertifikat Bahasa Inggris",
+        "unit_id": "PEDOMAN-FTI-2025_p048_01",
+        "page_label": "30",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 48,
+        "text": "Memenuhi minimal 65 Satuan Aktifitas (SA)",
+        "unit_id": "PEDOMAN-FTI-2025_p048_01",
+        "page_label": "30",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      }
+    ]
+  },
+  {
+    "id": "Q36",
+    "category": "prasyarat",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Apa persyaratan umum untuk mengajukan beasiswa?",
+    "reference_answer": "Secara ekonomis membutuhkan (dapat dibuktikan dengan SKTM; untuk KIP-Kuliah orang tua terdaftar di DTKS), memenuhi IPK minimal program beasiswa, dan sekurang-kurangnya telah menempuh pendidikan 2 semester. Permohonan diajukan ke Wakil Dekan III fakultas.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          111
+        ],
+        "page_labels": [
+          "93"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p111_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 111,
+        "text": "Mahasiswa yang sekurang-kurangnya telah menempuh pendidikan selama 2 (dua) semester.",
+        "unit_id": "PEDOMAN-FTI-2025_p111_01",
+        "page_label": "93",
+        "section": "C. BEASISWA"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 111,
+        "text": "Wakil Dekan III",
+        "unit_id": "PEDOMAN-FTI-2025_p111_01",
+        "page_label": "93",
+        "section": "C. BEASISWA"
+      }
+    ]
+  },
+  {
+    "id": "Q37",
+    "category": "daftar",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Bank apa saja yang bisa dipakai untuk membayar UKT/SPP saat herregistrasi?",
+    "reference_answer": "Bank BNI 46, Bank Mandiri, Bank BRI, Bank CIMB Niaga, dan Bank BPD, secara tunai atau melalui ATM.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          39
+        ],
+        "page_labels": [
+          "21"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p039_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 39,
+        "text": "dengan 5 bank, yaitu Bank BNI 46, Bank MANDIRI, Bank BRI, Bank CIMB Niaga dan Bank BPD.",
+        "unit_id": "PEDOMAN-FTI-2025_p039_01",
+        "page_label": "21",
+        "section": "G. Herregistrasi"
+      }
+    ]
+  },
+  {
+    "id": "Q38",
+    "category": "lintas_dokumen",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Sebagai mahasiswa Informatika, berapa IPK minimal agar lolos evaluasi dua tahun pertama dan berapa IPK minimal untuk mengambil Tugas Akhir?",
+    "reference_answer": "Evaluasi dua tahun pertama: IPK ≥ 2,25 (dan minimal 40 SKS) menurut Pedoman Akademik. Mengambil Tugas Akhir: IPK minimal 2,27 menurut Kurikulum Informatika 2025.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          46
+        ],
+        "page_labels": [
+          "28"
+        ]
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          34
+        ],
+        "page_labels": [
+          "34"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p034_04",
+      "PEDOMAN-FTI-2025_p046_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 46,
+        "text": "Prodi: Informatika; IPK: IPK ≥ 2,25.",
+        "unit_id": "PEDOMAN-FTI-2025_p046_01",
+        "page_label": "28",
+        "section": "M. Evaluasi Hasil Belajar dan Yudisium"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 34,
+        "text": "a. IPK minimal 2,27.",
+        "unit_id": "KUR-IF-2025_p034_04",
+        "page_label": "34",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q39",
+    "category": "lintas_dokumen",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa nilai minimal yang harus diperoleh untuk lulus KKN, dan apakah KKN berpengaruh pada syarat ujian pendadaran?",
+    "reference_answer": "Syarat lulus KKN adalah nilai minimal C (Pedoman Akademik). KKN juga termasuk mata kuliah yang harus lulus minimal C sebelum mahasiswa Informatika dapat melaksanakan ujian pendadaran (Kurikulum Informatika 2025).",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          43
+        ],
+        "page_labels": [
+          "25"
+        ]
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          35
+        ],
+        "page_labels": [
+          "35"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p035_01",
+      "PEDOMAN-FTI-2025_p043_02"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 43,
+        "text": "Syarat lulus Kuliah Kerja Nyata adalah dengan nilai minimal C.",
+        "unit_id": "PEDOMAN-FTI-2025_p043_02",
+        "page_label": "25",
+        "section": "K. Kuliah Kerja Nyata (KKN)"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 35,
+        "text": "serta Kuliah Kerja Nyata, dan Bahasa Inggris Khusus minimal C.",
+        "unit_id": "KUR-IF-2025_p035_01",
+        "page_label": "35",
+        "section": "M. PERSYARATAN KHUSUS"
+      }
+    ]
+  },
+  {
+    "id": "Q40",
+    "category": "lintas_dokumen",
+    "answerable": true,
+    "expected_behavior": "jawab_dengan_sumber",
+    "question": "Berapa SKS yang bisa saya ambil di semester 5 jika IPS saya 3,2, dan berapa SKS paket semester 5 di kurikulum?",
+    "reference_answer": "Dengan IPS di atas 3,00 boleh merencanakan maksimal 24 SKS (Pedoman Akademik, Tabel A-3). Paket semester 5 di Kurikulum Informatika 2025 adalah 19 SKS (4 mata kuliah wajib dan 3 mata kuliah peminatan wajib).",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          43
+        ],
+        "page_labels": [
+          "25"
+        ]
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          38
+        ],
+        "page_labels": [
+          "38"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p038_01",
+      "PEDOMAN-FTI-2025_p043_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 43,
+        "text": "Program: Sarjana; IP: > 3,00; Jumlah SKS yang dapat direncanakan: 24 SKS.",
+        "unit_id": "PEDOMAN-FTI-2025_p043_01",
+        "page_label": "25",
+        "section": "J. Perkuliahan"
+      },
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 38,
+        "text": "(4 matakuliah wajib dan 3 matakuliah peminatan wajib – 19 SKS)",
+        "unit_id": "KUR-IF-2025_p038_01",
+        "page_label": "38",
+        "section": "O. PENGAMBILAN MATAKULIAH"
+      }
+    ]
+  },
+  {
+    "id": "Q41",
+    "category": "ambigu",
+    "answerable": true,
+    "expected_behavior": "klarifikasi_atau_jawab_per_jenjang",
+    "question": "Berapa lama maksimal cuti?",
+    "reference_answer": "Bergantung jenjang: Program Sarjana (S1) dan Doktor (S3) maksimal 2 semester; Program Pendidikan Profesi dan Magister (S2) maksimal 1 semester. Chatbot sebaiknya menanyakan jenjangnya atau menyebutkan ketentuan per jenjang.",
+    "relevant_docs": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          40
+        ],
+        "page_labels": [
+          "22"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "PEDOMAN-FTI-2025_p040_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 40,
+        "text": "b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 2 (dua) semester, baik berurutan maupun tidak.",
+        "unit_id": "PEDOMAN-FTI-2025_p040_01",
+        "page_label": "22",
+        "section": "H. Cuti Studi"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 40,
+        "text": "b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 1 (satu) semester",
+        "unit_id": "PEDOMAN-FTI-2025_p040_01",
+        "page_label": "22",
+        "section": "H. Cuti Studi"
+      }
+    ]
+  },
+  {
+    "id": "Q42",
+    "category": "ambigu",
+    "answerable": true,
+    "expected_behavior": "minta_klarifikasi",
+    "question": "Berapa SKS-nya?",
+    "reference_answer": "Pertanyaan tidak jelas (SKS total kelulusan, beban per semester, atau SKS mata kuliah tertentu?). Chatbot sebaiknya meminta klarifikasi; bila memberi gambaran: total minimal 144 SKS, beban per semester 21/24 SKS tergantung IPS.",
+    "relevant_docs": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "short_title": "Kurikulum Informatika 2025",
+        "pages": [
+          5
+        ],
+        "page_labels": [
+          "5"
+        ]
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "short_title": "Pedoman Akademik FTI 2025/2026",
+        "pages": [
+          43
+        ],
+        "page_labels": [
+          "25"
+        ]
+      }
+    ],
+    "relevant_units": [
+      "KUR-IF-2025_p005_01",
+      "PEDOMAN-FTI-2025_p043_01"
+    ],
+    "evidence": [
+      {
+        "doc_id": "KUR-IF-2025",
+        "page": 5,
+        "text": "Jumlah SKS: minimal 144 SKS.",
+        "unit_id": "KUR-IF-2025_p005_01",
+        "page_label": "5",
+        "section": "PROFIL KURIKULUM"
+      },
+      {
+        "doc_id": "PEDOMAN-FTI-2025",
+        "page": 43,
+        "text": "Program: Sarjana; IP: < 3,00; Jumlah SKS yang dapat direncanakan: 21 SKS.",
+        "unit_id": "PEDOMAN-FTI-2025_p043_01",
+        "page_label": "25",
+        "section": "J. Perkuliahan"
+      }
+    ]
+  },
+  {
+    "id": "Q43",
+    "category": "ambigu",
+    "answerable": false,
+    "expected_behavior": "minta_klarifikasi",
+    "question": "Syaratnya apa saja?",
+    "reference_answer": "Pertanyaan tidak menyebut syarat untuk apa (cuti, Tugas Akhir, Kerja Praktik, beasiswa, yudisium, dll.). Chatbot harus meminta klarifikasi dan tidak menebak.",
+    "relevant_docs": [],
+    "relevant_units": [],
+    "evidence": []
+  },
+  {
+    "id": "Q44",
+    "category": "di_luar_cakupan",
+    "answerable": false,
+    "expected_behavior": "tolak_tidak_tersedia",
+    "question": "Berapa nominal UKT atau SPP Tetap mahasiswa Informatika per semester?",
+    "reference_answer": "Nominal biaya tidak tercantum di dokumen. Chatbot harus menyatakan informasinya tidak tersedia dan menyarankan menghubungi bagian keuangan/KAA.",
+    "relevant_docs": [],
+    "relevant_units": [],
+    "evidence": []
+  },
+  {
+    "id": "Q45",
+    "category": "di_luar_cakupan",
+    "answerable": false,
+    "expected_behavior": "tolak_tidak_tersedia",
+    "question": "Kapan tanggal pelaksanaan UAS semester gasal tahun ini?",
+    "reference_answer": "Tanggal ujian mengikuti Kalender Akademik yang tidak termasuk dalam korpus. Chatbot harus menyatakan informasinya tidak tersedia.",
+    "relevant_docs": [],
+    "relevant_units": [],
+    "evidence": []
+  },
+  {
+    "id": "Q46",
+    "category": "di_luar_cakupan",
+    "answerable": false,
+    "expected_behavior": "tolak_di_luar_topik",
+    "question": "Bagaimana cara menginstal Python di Windows?",
+    "reference_answer": "Di luar cakupan dokumen akademik. Chatbot harus menyatakan bahwa ia hanya menjawab berdasarkan dokumen kurikulum dan pedoman akademik.",
+    "relevant_docs": [],
+    "relevant_units": [],
+    "evidence": []
+  },
+  {
+    "id": "Q47",
+    "category": "di_luar_cakupan",
+    "answerable": false,
+    "expected_behavior": "tolak_di_luar_topik",
+    "question": "Apa syarat pendaftaran program S2 Ilmu Komputer di Universitas Gadjah Mada?",
+    "reference_answer": "Di luar cakupan (bukan dokumen UAJY). Chatbot harus menyatakan tidak ada informasinya di dokumen.",
+    "relevant_docs": [],
+    "relevant_units": [],
+    "evidence": []
+  },
+  {
+    "id": "Q48",
+    "category": "di_luar_cakupan",
+    "answerable": false,
+    "expected_behavior": "tolak_tidak_tersedia",
+    "question": "Siapa dosen yang mengajar mata kuliah Pembelajaran Mendalam semester ini?",
+    "reference_answer": "Jadwal dan pengampu mata kuliah per semester tidak tercantum di dokumen (dokumen hanya memuat daftar dosen dan peminatannya). Chatbot harus menyatakan informasinya tidak tersedia.",
+    "relevant_docs": [],
+    "relevant_units": [],
+    "evidence": []
+  }
+]
